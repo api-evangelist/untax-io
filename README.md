@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Untax is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://untax.io/
+Untax is a veteran‑owned company that helps homeowners review property tax assessments and seek potential savings. Founded by Army veteran Daniel Hallman, Untax offers free veteran support, planned fee‑based services, and tools to compare property records, though payments and filing are currently disabled in its pilot phase. The service provides property tax guides, appeal assistance, and integrates with GISDB for county data.
+
+**Areas:** Company · PropertyTax · VeteranOwned · RealEstate · FinancialTech
+
+## Untax on APIs.io
+
+Everything profiled for Untax is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/untax-io/](https://apis.io/providers/untax-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (10)
+
+- [Untax Audits API](https://apis.io/apis/untax-io/untax-io-audits-api/) — The Audits API from Untax, for audits.
+- [Untax Escrow API](https://apis.io/apis/untax-io/untax-io-escrow-api/) — The Escrow API from Untax, for escrow.
+- [Untax Evidence API](https://apis.io/apis/untax-io/untax-io-evidence-api/) — The Evidence API from Untax, for evidence.
+- [Untax MCP API](https://apis.io/apis/untax-io/untax-io-mcp-api/) — The Mcp API from Untax, for mcp.
+- [Untax Microtransactions API](https://apis.io/apis/untax-io/untax-io-microtransactions-api/) — The Microtransactions API from Untax, for microtransactions.
+- [Untax OAuth API](https://apis.io/apis/untax-io/untax-io-oauth-api/) — The Oauth API from Untax, for oauth.
+- [Untax Pay API](https://apis.io/apis/untax-io/untax-io-pay-api/) — The Pay API from Untax, for pay.
+- [Untax Properties API](https://apis.io/apis/untax-io/untax-io-properties-api/) — The Properties API from Untax, for properties.
+- [Untax Veteran API](https://apis.io/apis/untax-io/untax-io-veteran-api/) — The Veteran API from Untax, for veteran.
+- [Untax Webhooks API](https://apis.io/apis/untax-io/untax-io-webhooks-api/) — The Webhooks API from Untax, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Untax Agentic Access](https://apis.io/agentic-access/untax-io/untax-io-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Untax API Rules](https://apis.io/rules/untax-io/untax-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Untax Authentication](https://apis.io/security/untax-io/untax-io-authentication/)
+- [Untax Domain Security](https://apis.io/security/untax-io/untax-io-domain-security/)
+- [Untax Vulnerability Disclosure](https://apis.io/security/untax-io/untax-io-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Untax Scopes](https://apis.io/scopes/untax-io/untax-io-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Untax Plans Pricing](https://apis.io/plans/untax-io/untax-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://untax.io/)
+- [Documentation](https://untax.io/guides)
+- [Getting started](https://untax.io/integrations/0.4.1)
+- [API reference](https://untax.io/llms.txt)
+- [Pricing](https://untax.io/pricing)
+- [Support](https://untax.io/support)
+- [Security](https://untax.io/privacy)
+- [Terms of service](https://untax.io/terms)
+- [Privacy policy](https://untax.io/privacy)
+- [GitHub](https://github.com/mooshee)
+
+## API Evangelist rating
+
+**Kin Score 52.4** — developing · rubric 0.27.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 44.8 |
+| Contract governance | 65.5 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 60.0 |
+
+**Agent readiness 46.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/untax-io/](https://apis.io/providers/untax-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Untax: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/untax-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
